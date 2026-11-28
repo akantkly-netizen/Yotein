@@ -233,6 +233,19 @@ def _load_locales() -> dict:
 
 _EXTRA_LOCALES = {
     "fa": {
+        'err.fmt': '❗ خطا\nسطح: {level}\nتوضیحات: {desc}',
+        'err.level.normal': '🟢 معمولی',
+        'err.level.yellow': '🟡 زرد',
+        'err.level.red': '🔴 قرمز',
+        'err.desc.net': 'اتصال ربات به سرور مبدأ موقتاً محدود یا ناپایداره. این خطا معمولاً بعد چند دقیقه رفع می\u200cشه؛ بعداً دوباره امتحان کن.',
+        'err.desc.rate': 'تعداد درخواست\u200cها موقتاً محدود شده. این خطا معمولاً بعد چند دقیقه رفع می\u200cشه؛ بعداً دوباره امتحان کن.',
+        'err.desc.send': 'فایل به\u200cموقع به تلگرام نرسید. این خطا معمولاً بعد چند دقیقه رفع می\u200cشه؛ بعداً دوباره امتحان کن.',
+        'err.desc.proc': 'پردازش فایل موقتاً انجام نشد. این خطا معمولاً بعد چند دقیقه رفع می\u200cشه؛ بعداً دوباره امتحان کن.',
+        'err.desc.link': 'لینک شما خونده نشد. اگه لینک عمومی بود، این گزارش برای مدیران فرستاده شد؛ صبر کنید تا عیب\u200cیابی کنن.',
+        'err.desc.notfound': 'ویدیو پیدا نشد. اگه لینک عمومی بود، این گزارش برای مدیران فرستاده شد؛ صبر کنید تا عیب\u200cیابی کنن.',
+        'err.desc.restricted': 'این محتوا برای ربات قابل دیدن نیست (خصوصی یا محدود\u200cشده). اگه عمومی بود، این گزارش برای مدیران فرستاده شد؛ صبر کنید تا عیب\u200cیابی کنن.',
+        'err.desc.red': 'ربات در دست تعمیره و در سریع\u200cترین زمان ممکن به دست شما می\u200cرسه.',
+        'err.fixed': '✅ آپدیت انجام شد و مشکلات رفع شد. می\u200cتونی دوباره لینکت رو بفرستی.',
         "yt.bot_check": '❌ یوتیوب الان ربات رو شناسایی کرده و این ویدیو رو نمی\u200cده. چند دقیقه دیگه دوباره امتحان کن؛ مدیر هم مطلع شد.',
         "ig.login_wall": '❌ اینستاگرام الان به ربات اجازه\u200cی دیدن این پست رو نمی\u200cده (ورود لازمه یا محدودیت سرعت). چند دقیقه دیگه دوباره امتحان کن؛ اگه تکرار شد، به مدیر ربات خبر بده.',
         "ext.btn": "🌐 دانلود خارجی (لینک مستقیم)",
@@ -250,6 +263,19 @@ _EXTRA_LOCALES = {
         "ext.failed": "❌ دانلود خارجی انجام نشد:\n",
     },
     "en": {
+        'err.fmt': '❗ Error\nLevel: {level}\nDetails: {desc}',
+        'err.level.normal': '🟢 Normal',
+        'err.level.yellow': '🟡 Yellow',
+        'err.level.red': '🔴 Red',
+        'err.desc.net': "The bot's connection to the source server is temporarily limited or unstable. This error usually clears up within a few minutes; please try again later.",
+        'err.desc.rate': 'Requests are temporarily limited. This error usually clears up within a few minutes; please try again later.',
+        'err.desc.send': "The file didn't reach Telegram in time. This error usually clears up within a few minutes; please try again later.",
+        'err.desc.proc': "The file couldn't be processed right now. This error usually clears up within a few minutes; please try again later.",
+        'err.desc.link': "Your link couldn't be read. If the link was public, this report has been sent to the admins; please wait while they investigate.",
+        'err.desc.notfound': "The video wasn't found. If the link was public, this report has been sent to the admins; please wait while they investigate.",
+        'err.desc.restricted': "The bot can't view this content (private or restricted). If it was public, this report has been sent to the admins; please wait while they investigate.",
+        'err.desc.red': 'The bot is being repaired and will be back in your hands as soon as possible.',
+        'err.fixed': '✅ The update is done and the problems are fixed. You can send your link again.',
         "yt.bot_check": '❌ YouTube is currently blocking the bot from getting this video. Try again in a few minutes; the admin has been notified.',
         "ig.login_wall": "❌ Instagram isn't letting the bot view this post right now (login required or rate limit). Try again in a few minutes; if it keeps happening, let the bot admin know.",
         "ext.btn": "🌐 External download (direct link)",
@@ -267,6 +293,19 @@ _EXTRA_LOCALES = {
         "ext.failed": "❌ The external download failed:\n",
     },
     "tr": {
+        'err.fmt': '❗ Hata\nSeviye: {level}\nAçıklama: {desc}',
+        'err.level.normal': '🟢 Normal',
+        'err.level.yellow': '🟡 Sarı',
+        'err.level.red': '🔴 Kırmızı',
+        'err.desc.net': 'Botun kaynak sunucuyla bağlantısı geçici olarak sınırlı veya kararsız. Bu hata genellikle birkaç dakika içinde düzelir; lütfen daha sonra tekrar dene.',
+        'err.desc.rate': 'İstekler geçici olarak sınırlandı. Bu hata genellikle birkaç dakika içinde düzelir; lütfen daha sonra tekrar dene.',
+        'err.desc.send': "Dosya Telegram'a zamanında ulaşmadı. Bu hata genellikle birkaç dakika içinde düzelir; lütfen daha sonra tekrar dene.",
+        'err.desc.proc': 'Dosya şu anda işlenemedi. Bu hata genellikle birkaç dakika içinde düzelir; lütfen daha sonra tekrar dene.',
+        'err.desc.link': 'Bağlantın okunamadı. Bağlantı herkese açıksa bu rapor yöneticilere gönderildi; lütfen sorunu inceleyene kadar bekle.',
+        'err.desc.notfound': 'Video bulunamadı. Bağlantı herkese açıksa bu rapor yöneticilere gönderildi; lütfen sorunu inceleyene kadar bekle.',
+        'err.desc.restricted': 'Bot bu içeriği göremiyor (özel veya kısıtlı). Herkese açıksa bu rapor yöneticilere gönderildi; lütfen sorunu inceleyene kadar bekle.',
+        'err.desc.red': 'Bot tamir ediliyor ve en kısa sürede tekrar sizinle olacak.',
+        'err.fixed': '✅ Güncelleme tamamlandı ve sorunlar giderildi. Bağlantını yeniden gönderebilirsin.',
         "yt.bot_check": '❌ YouTube şu anda botun bu videoyu almasını engelliyor. Birkaç dakika sonra tekrar dene; yönetici bilgilendirildi.',
         "ig.login_wall": '❌ Instagram şu anda botun bu gönderiyi görmesine izin vermiyor (giriş gerekli ya da hız sınırı). Birkaç dakika sonra tekrar dene; devam ederse bot yöneticisine haber ver.',
         "ext.btn": "🌐 Harici indirme (doğrudan bağlantı)",
@@ -284,6 +323,19 @@ _EXTRA_LOCALES = {
         "ext.failed": "❌ Harici indirme başarısız oldu:\n",
     },
     "ru": {
+        'err.fmt': '❗ Ошибка\nУровень: {level}\nОписание: {desc}',
+        'err.level.normal': '🟢 Обычный',
+        'err.level.yellow': '🟡 Жёлтый',
+        'err.level.red': '🔴 Красный',
+        'err.desc.net': 'Соединение бота с исходным сервером временно ограничено или нестабильно. Обычно эта ошибка исчезает через несколько минут; попробуй позже.',
+        'err.desc.rate': 'Запросы временно ограничены. Обычно эта ошибка исчезает через несколько минут; попробуй позже.',
+        'err.desc.send': 'Файл не успел дойти до Telegram. Обычно эта ошибка исчезает через несколько минут; попробуй позже.',
+        'err.desc.proc': 'Сейчас не удалось обработать файл. Обычно эта ошибка исчезает через несколько минут; попробуй позже.',
+        'err.desc.link': 'Твою ссылку не удалось прочитать. Если ссылка была публичной, отчёт отправлен администраторам; подожди, пока они разберутся.',
+        'err.desc.notfound': 'Видео не найдено. Если ссылка была публичной, отчёт отправлен администраторам; подожди, пока они разберутся.',
+        'err.desc.restricted': 'Бот не может открыть этот контент (приватный или с ограничениями). Если он был публичным, отчёт отправлен администраторам; подожди, пока они разберутся.',
+        'err.desc.red': 'Бот на ремонте и вернётся к тебе в кратчайшие сроки.',
+        'err.fixed': '✅ Обновление выполнено, проблемы устранены. Можешь снова отправить ссылку.',
         "yt.bot_check": '❌ YouTube сейчас не даёт боту получить это видео. Попробуй снова через несколько минут; администратор уведомлён.',
         "ig.login_wall": '❌ Instagram сейчас не позволяет боту открыть этот пост (нужен вход или превышен лимит запросов). Попробуй снова через несколько минут; если повторится, сообщи администратору бота.',
         "ext.btn": "🌐 Внешняя загрузка (прямая ссылка)",
@@ -301,6 +353,19 @@ _EXTRA_LOCALES = {
         "ext.failed": "❌ Внешняя загрузка не удалась:\n",
     },
     "es": {
+        'err.fmt': '❗ Error\nNivel: {level}\nDetalles: {desc}',
+        'err.level.normal': '🟢 Normal',
+        'err.level.yellow': '🟡 Amarillo',
+        'err.level.red': '🔴 Rojo',
+        'err.desc.net': 'La conexión del bot con el servidor de origen está limitada o inestable de forma temporal. Este error suele resolverse en unos minutos; inténtalo de nuevo más tarde.',
+        'err.desc.rate': 'Las solicitudes están limitadas temporalmente. Este error suele resolverse en unos minutos; inténtalo de nuevo más tarde.',
+        'err.desc.send': 'El archivo no llegó a Telegram a tiempo. Este error suele resolverse en unos minutos; inténtalo de nuevo más tarde.',
+        'err.desc.proc': 'No se pudo procesar el archivo ahora mismo. Este error suele resolverse en unos minutos; inténtalo de nuevo más tarde.',
+        'err.desc.link': 'No se pudo leer tu enlace. Si el enlace era público, este informe se ha enviado a los administradores; espera mientras lo investigan.',
+        'err.desc.notfound': 'No se encontró el vídeo. Si el enlace era público, este informe se ha enviado a los administradores; espera mientras lo investigan.',
+        'err.desc.restricted': 'El bot no puede ver este contenido (privado o restringido). Si era público, este informe se ha enviado a los administradores; espera mientras lo investigan.',
+        'err.desc.red': 'El bot está en reparación y volverá a tus manos lo antes posible.',
+        'err.fixed': '✅ La actualización se ha completado y los problemas están resueltos. Puedes volver a enviar tu enlace.',
         "yt.bot_check": '❌ YouTube está bloqueando ahora mismo al bot para obtener este vídeo. Inténtalo de nuevo en unos minutos; el administrador ha sido avisado.',
         "ig.login_wall": '❌ Instagram no deja que el bot vea esta publicación ahora mismo (se requiere inicio de sesión o hay un límite de velocidad). Inténtalo de nuevo en unos minutos; si se repite, avisa al administrador del bot.',
         "ext.btn": "🌐 Descarga externa (enlace directo)",
@@ -318,6 +383,19 @@ _EXTRA_LOCALES = {
         "ext.failed": "❌ La descarga externa falló:\n",
     },
     "fr": {
+        'err.fmt': '❗ Erreur\nNiveau : {level}\nDétails : {desc}',
+        'err.level.normal': '🟢 Normal',
+        'err.level.yellow': '🟡 Jaune',
+        'err.level.red': '🔴 Rouge',
+        'err.desc.net': "La connexion du bot avec le serveur d'origine est temporairement limitée ou instable. Cette erreur se résout généralement en quelques minutes ; réessaie plus tard.",
+        'err.desc.rate': 'Les requêtes sont temporairement limitées. Cette erreur se résout généralement en quelques minutes ; réessaie plus tard.',
+        'err.desc.send': "Le fichier n'est pas arrivé à temps sur Telegram. Cette erreur se résout généralement en quelques minutes ; réessaie plus tard.",
+        'err.desc.proc': "Le fichier n'a pas pu être traité pour le moment. Cette erreur se résout généralement en quelques minutes ; réessaie plus tard.",
+        'err.desc.link': "Ton lien n'a pas pu être lu. Si le lien était public, ce rapport a été envoyé aux administrateurs ; patiente pendant qu'ils enquêtent.",
+        'err.desc.notfound': "La vidéo est introuvable. Si le lien était public, ce rapport a été envoyé aux administrateurs ; patiente pendant qu'ils enquêtent.",
+        'err.desc.restricted': "Le bot ne peut pas voir ce contenu (privé ou restreint). S'il était public, ce rapport a été envoyé aux administrateurs ; patiente pendant qu'ils enquêtent.",
+        'err.desc.red': 'Le bot est en réparation et te sera rendu dès que possible.',
+        'err.fixed': '✅ La mise à jour est terminée et les problèmes sont résolus. Tu peux renvoyer ton lien.',
         "yt.bot_check": "❌ YouTube empêche actuellement le bot de récupérer cette vidéo. Réessaie dans quelques minutes ; l'administrateur a été prévenu.",
         "ig.login_wall": "❌ Instagram ne laisse pas le bot consulter cette publication pour le moment (connexion requise ou limite de débit). Réessaie dans quelques minutes ; si cela se répète, préviens l'administrateur du bot.",
         "ext.btn": "🌐 Téléchargement externe (lien direct)",
@@ -1308,7 +1386,7 @@ async def handle_music_query(update: Update, context: ContextTypes.DEFAULT_TYPE,
         entries = await asyncio.to_thread(search_music_list, query_text, 50, "ytmusic")
     except Exception as e:
         logger.exception("search_music_list failed")
-        await status_msg.edit_text(T("handle_music_query.3") + str(e)[:300])
+        await status_msg.edit_text(await fail_user(update.message.get_bot(), e, "music_search", update.effective_user.id))
         return
 
     key = f"{chat_id}_{status_msg.message_id}"
@@ -1381,7 +1459,7 @@ async def handle_music_youtube_fallback(update: Update, context: ContextTypes.DE
         entries = await asyncio.to_thread(search_music_list, query_text, 50, "youtube")
     except Exception as e:
         logger.exception("youtube fallback search failed")
-        await set_status(query, T("handle_music_query.3") + str(e)[:300])
+        await set_status(query, await fail_user(query.get_bot(), e, "music_search_yt", query.from_user.id))
         return
 
     session["entries"] = entries
@@ -1445,24 +1523,7 @@ async def show_quality_picker(message, chat_id: int, url: str, status_msg=None, 
         info = await asyncio.to_thread(extract_info, url)
     except Exception as e:
         logger.exception("extract_info failed")
-        if isinstance(e, InstagramLoginWall):
-            err_text = str(e)
-            try:
-                asyncio.create_task(alert_admins_ig_problem(message.get_bot()))
-            except Exception:
-                logger.exception("could not alert admins about the Instagram login wall")
-        elif isinstance(e, YouTubeBotCheck):
-            err_text = str(e)
-            try:
-                asyncio.create_task(alert_admins_yt_problem(message.get_bot()))
-            except Exception:
-                logger.exception("could not alert admins about the YouTube bot check")
-        elif isinstance(e, InstagramAudienceRestricted):
-            err_text = str(e)
-        else:
-            err_text = (
-                T("show_quality_picker.1") + str(e)[:300]
-            )
+        err_text = await fail_user(message.get_bot(), e, "info", chat_id, url)
         if status_msg:
             await status_msg.edit_text(err_text)
         else:
@@ -1642,9 +1703,7 @@ async def show_playlist(message, chat_id: int, url: str, status_msg):
         info = await asyncio.to_thread(extract_playlist, url)
     except Exception as e:
         logger.exception("extract_playlist failed")
-        await status_msg.edit_text(
-            T("show_playlist.1") + str(e)[:300]
-        )
+        await status_msg.edit_text(await fail_user(message.get_bot(), e, "playlist", chat_id, url))
         return
 
     entries, skipped = parse_playlist_entries(info)
@@ -1955,6 +2014,13 @@ CREATE TABLE IF NOT EXISTS external_files (
 );
 CREATE TABLE IF NOT EXISTS kv_store (
     key TEXT PRIMARY KEY, value TEXT
+);
+CREATE TABLE IF NOT EXISTS incidents (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    code TEXT NOT NULL, level TEXT NOT NULL,
+    user_id INTEGER NOT NULL, chat_id INTEGER NOT NULL,
+    created_at TEXT NOT NULL, resolved_at TEXT,
+    place TEXT, url TEXT, tech TEXT
 )
 """
 
@@ -1993,6 +2059,13 @@ CREATE TABLE IF NOT EXISTS external_files (
 );
 CREATE TABLE IF NOT EXISTS kv_store (
     key TEXT PRIMARY KEY, value TEXT
+);
+CREATE TABLE IF NOT EXISTS incidents (
+    id BIGSERIAL PRIMARY KEY,
+    code TEXT NOT NULL, level TEXT NOT NULL,
+    user_id BIGINT NOT NULL, chat_id BIGINT NOT NULL,
+    created_at TEXT NOT NULL, resolved_at TEXT,
+    place TEXT, url TEXT, tech TEXT
 )
 """
 
@@ -2191,6 +2264,44 @@ class Database:
             )
 
         self.run(fn)
+
+    def add_incident(self, code, level, user_id, chat_id, place, url, tech) -> int:
+        def fn(t):
+            return t.exec(
+                "INSERT INTO incidents(code, level, user_id, chat_id, created_at, place, url, tech)"
+                " VALUES (?,?,?,?,?,?,?,?) RETURNING id",
+                (code, level, user_id, chat_id, to_iso(utcnow()), place, url, tech),
+            ).fetchone()["id"]
+
+        return self.run(fn)
+
+    def unresolved_incidents(self, codes=None, levels=None):
+        def fn(t):
+            sql = "SELECT id, user_id, chat_id, code FROM incidents WHERE resolved_at IS NULL"
+            params = []
+            if levels:
+                sql += " AND level IN (" + ",".join("?" * len(levels)) + ")"
+                params += list(levels)
+            if codes:
+                sql += " AND code IN (" + ",".join("?" * len(codes)) + ")"
+                params += list(codes)
+            return t.exec(sql, tuple(params)).fetchall()
+
+        return self.run(fn)
+
+    def resolve_incidents(self, ids):
+        ids = list(ids)
+        for i in range(0, len(ids), 400):
+            chunk = ids[i:i + 400]
+            self.run(lambda t, c=chunk: t.exec(
+                "UPDATE incidents SET resolved_at=? WHERE id IN (" + ",".join("?" * len(c)) + ")",
+                tuple([to_iso(utcnow())] + c)))
+
+    def incident_stats(self, since_iso: str):
+        rows = self.run(lambda t: t.exec(
+            "SELECT code, level, COUNT(*) AS c, SUM(CASE WHEN resolved_at IS NULL THEN 1 ELSE 0 END) AS open_c"
+            " FROM incidents WHERE created_at >= ? GROUP BY code, level ORDER BY c DESC", (since_iso,)).fetchall())
+        return [{"code": r["code"], "level": r["level"], "c": int(r["c"]), "open": int(r["open_c"] or 0)} for r in rows]
 
     def count_external_today(self, user_id: int) -> int:
         row = self.run(
@@ -3086,10 +3197,312 @@ async def handle_quality_choice(update: Update, context: ContextTypes.DEFAULT_TY
     except Exception as e:
         logger.exception("download/send failed")
         stop_event.set()
-        await set_status(query, T("handle_quality_choice.6") + str(e)[:300])
+        await set_status(query, await fail_user(context.bot, e, "download", query.from_user.id, entry.get("url")))
     finally:
         shutil.rmtree(tmp_dir, ignore_errors=True)
         PENDING.pop(key, None)
+
+
+# --------------------------------------------------------------------------------------
+# سیستم خطا: هر خطا یه کد و سطح (معمولی / زرد / قرمز) می‌گیره؛ کاربر یه پیام ساده و قالب‌دار می‌بینه
+# (بدون جزئیات فنی) و مدیرها گزارش کامل با «مشکل چیه / چطور رفعش کنم» می‌گیرن.
+# --------------------------------------------------------------------------------------
+ERR_LEVEL_FA = {"normal": "🟢 معمولی", "yellow": "🟡 زرد", "red": "🔴 قرمز"}
+
+# code -> سطح، کلید متن کاربر، و توضیح برای مدیر
+ERROR_CATALOG = {
+    "N101": {"level": "normal", "desc": "net", "title": "اتصال ناپایدار / تایم‌اوت",
+             "why": "اتصال ربات به سرور مبدأ (اینستاگرام/یوتیوب/...) موقتاً قطع یا کند شد.",
+             "fix": "معمولاً خودش درست می‌شه. اگه تکرار شد: Deploy Logs و Metrics ریلوی رو ببین؛ ممکنه آی‌پی سرور محدود شده باشه (Region رو عوض کن)."},
+    "N102": {"level": "normal", "desc": "rate", "title": "محدودیت تعداد درخواست (429 / Flood)",
+             "why": "سرور مبدأ یا تلگرام درخواست‌های زیاد رو موقتاً رد کرد.",
+             "fix": "چند دقیقه صبر کن. اگه زیاد تکرار می‌شه REQUEST_COOLDOWN_SECONDS رو بیشتر کن و ربات رو پشت‌سرهم ری‌استارت نکن."},
+    "N103": {"level": "normal", "desc": "send", "title": "ارسال فایل به تلگرام ناموفق",
+             "why": "آپلود فایل به تلگرام قطع شد یا تایم‌اوت خورد.",
+             "fix": "معمولاً موقتیه. اگه روی فایل‌های بزرگ تکرار می‌شه: سرور لوکال Bot API (TELEGRAM_API_ID/HASH) باید سالم باشه."},
+    "N104": {"level": "normal", "desc": "net", "title": "خطای موقت سرور مبدأ (5xx / 403)",
+             "why": "سرور مبدأ خطای موقت داد (مثلاً 502/503 یا 403 از سرورهای ویدیو).",
+             "fix": "صبر کن. اگه فقط یوتیوب و دائمیه: yt-dlp رو آپدیت کن (ریبیلد با آخرین نسخه) و کوکی/آی‌پی رو چک کن."},
+    "N105": {"level": "normal", "desc": "proc", "title": "پردازش فایل (ffmpeg) ناموفق",
+             "why": "تبدیل/ادغام فایل انجام نشد؛ فایل خراب، کمبود دیسک/RAM یا مشکل ffmpeg.",
+             "fix": "ffmpeg توی Dockerfile نصب باشه؛ فضای دیسک و RAM کانتینر رو چک کن."},
+    "N106": {"level": "normal", "desc": "net", "title": "گوگل درایو (دانلود خارجی) موقتاً ناموفق",
+             "why": "آپلود/پاک‌کردن توی درایو با خطای شبکه یا سرور گوگل روبه‌رو شد.",
+             "fix": "معمولاً موقتی. /gdrive رو بزن ببین وصله و فضای درایو پر نیست."},
+    "Y201": {"level": "yellow", "desc": "link", "title": "لینک خونده نشد",
+             "why": "yt-dlp نتونست از این لینک ویدیو دربیاره (لینک پشتیبانی‌نشده/اشتباه، یا ساختار سایت عوض شده).",
+             "fix": "لینک رو خودت امتحان کن. اگه عمومی و سالمه، yt-dlp رو آپدیت کن (ریبیلد)."},
+    "Y202": {"level": "yellow", "desc": "notfound", "title": "ویدیو پیدا نشد",
+             "why": "ویدیو حذف شده/وجود نداره یا لینک ناقصه.",
+             "fix": "معمولاً مشکل از لینکه؛ فقط اگه چند نفر با لینک سالم همین خطا رو گرفتن بررسی کن."},
+    "Y203": {"level": "yellow", "desc": "restricted", "title": "محتوای خصوصی / محدود",
+             "why": "پست خصوصیه یا محدودیت سنی/منطقه/عضویت داره؛ حساب ربات اجازه‌ی دیدن نداره.",
+             "fix": "اگه پست عمومی بود، کوکیِ حسابی که اجازه‌ی دیدن داره رو بفرست (/cookies). برای پست خصوصی کاری نمی‌شه کرد."},
+    "Y299": {"level": "yellow", "desc": "link", "title": "خطای ناشناخته",
+             "why": "خطایی که توی هیچ دسته‌ای نبود؛ احتمالاً باگ یا تغییر ناگهانی سایت مبدأ.",
+             "fix": "«جزئیات فنی» پایین رو ببین. اگه تکرار شد برام بفرست تا درستش کنم."},
+    "R301": {"level": "red", "desc": "red", "title": "اینستاگرام: ورود لازمه / کوکی باطل",
+             "why": "اینستاگرام ربات رو به صفحه‌ی ورود فرستاد (کوکی نیست، منقضی شده یا نشستش باطل شده).",
+             "fix": "/cookies رو بزن؛ کوکی تازه‌ی اینستاگرام (cookies.txt) رو از پنجره‌ی ناشناس، بدون Logout، برای ربات بفرست."},
+    "R302": {"level": "red", "desc": "red", "title": "یوتیوب: ربات شناسایی شد",
+             "why": "یوتیوب «ثابت کن ربات نیستی» داد؛ کوکی نیست/باطله یا آی‌پی سرور محدود شده.",
+             "fix": "کوکی تازه‌ی یوتیوب بفرست (Incognito + youtube.com/robots.txt). اگه بدتر شد Region ریلوی رو عوض کن."},
+    "R303": {"level": "red", "desc": "red", "title": "توکن ربات تلگرام",
+             "why": "تلگرام توکن ربات رو قبول نمی‌کنه (عوض یا Revoke شده).",
+             "fix": "توی BotFather توکن رو ببین، متغیر TELEGRAM_BOT_TOKEN رو توی Railway درست کن و ری‌دیپلوی بزن."},
+    "R304": {"level": "red", "desc": "red", "title": "گوگل درایو: احراز هویت",
+             "why": "توکن درایو منقضی/باطل شده یا درایو وصل نیست.",
+             "fix": "/gdrive reset بعد /gdrive. مطمئن شو اپ توی Google Cloud روی «In production» باشه (توکن تستی بعد ۷ روز منقضی می‌شه)."},
+    "R305": {"level": "red", "desc": "red", "title": "کلید سرویس تشخیص آهنگ",
+             "why": "کلید API (AudD / Gemini / ACRCloud) اشتباه، منقضی یا اعتبارش تموم شده.",
+             "fix": "متغیرهای AUDD_API_KEY / GEMINI_API_KEY / ACRCloud رو توی Variables ریلوی چک کن."},
+}
+ERR_WHERE_FA = {
+    "info": "گرفتن اطلاعات لینک", "download": "دانلود/ارسال فایل", "playlist": "خواندن پلی‌لیست",
+    "music_search": "جستجوی موزیک", "music_search_yt": "جستجوی موزیک در یوتیوب",
+    "external": "دانلود خارجی (درایو)", "song_deliver": "ارسال آهنگ", "song_search": "پیدا کردن نسخه‌ی رسمی آهنگ",
+    "song_identify": "تشخیص آهنگ ویدیو", "upload_extract": "استخراج صدا از فایل",
+    "upload_identify": "تشخیص آهنگ از فایل", "handler": "خطای پیش‌بینی‌نشده‌ی ربات",
+}
+_ERR_SEND_WHERES = ("download", "song_deliver", "upload_extract", "external")
+_ERR_PRIVATE = ("private video", "this video is private", "members-only", "members only", "confirm your age",
+                "age-restricted", "age restricted", "not available in your country", "blocked it in your country",
+                "geo restrict", "this content isn't available", "only available to")
+_ERR_NOTFOUND = ("video unavailable", "this video is not available", "has been removed", "does not exist",
+                 "http error 404", "404: not found", "was deleted", "no longer available", "no video could be found",
+                 "has been terminated", "account associated with this video")
+_ERR_RATE = ("http error 429", "too many requests", "rate limit", "rate-limit", "flood control", "retry after")
+_ERR_SERVER = ("http error 500", "http error 502", "http error 503", "http error 504", "http error 403", "bad gateway",
+               "service unavailable", "gateway time-out", "gateway timeout", "internal server error")
+_ERR_NET = ("timed out", "timeout", "connection reset", "connection aborted", "connection refused",
+            "remote end closed", "temporary failure in name resolution", "name or service not known",
+            "network is unreachable", "ssl:", "ssl error", "incompleteread", "unable to download webpage",
+            "unable to connect", "max retries exceeded", "read error", "eof occurred", "broken pipe")
+_ERR_PROC = ("postprocessing", "ffmpeg", "ffprobe", "conversion failed", "invalid data found when processing input",
+             "moov atom not found")
+_ERR_LINK = ("unsupported url", "is not a valid url", "unable to extract", "no video formats found",
+             "requested format is not available", "unable to find", "no suitable", "invalid url", "no video found")
+_ERR_BENIGN = ("message is not modified", "query is too old", "message to edit not found", "message can't be deleted",
+               "message to delete not found", "message to be replied not found", "query id is invalid")
+_err_window = {}
+
+
+def classify_error(exc, where: str = "") -> str:
+    """کد خطا رو از روی نوع و متن استثنا برمی‌گردونه (همیشه یه کد معتبر از ERROR_CATALOG)."""
+    text = str(exc).lower()
+    if isinstance(exc, InstagramLoginWall):
+        return "R301"
+    if isinstance(exc, YouTubeBotCheck):
+        return "R302"
+    if isinstance(exc, InstagramAudienceRestricted):
+        return "Y203"
+    try:
+        from telegram import error as tgerr
+
+        if isinstance(exc, tgerr.InvalidToken):
+            return "R303"
+        if isinstance(exc, tgerr.RetryAfter):
+            return "N102"
+        if isinstance(exc, tgerr.NetworkError):  # شامل TimedOut
+            return "N103" if where in _ERR_SEND_WHERES else "N101"
+    except Exception:
+        pass
+    if isinstance(exc, GDriveError):
+        auth = ("not connected", "token", "invalid_grant", "unauthorized", "401", "403")
+        return "R304" if any(k in text for k in auth) else "N106"
+    if any(k in text for k in ("confirm you're not a bot", "confirm you’re not a bot", "sign in to confirm you")):
+        return "R302"
+    if "api key" in text or "apikey" in text:
+        return "R305"
+    if any(k in text for k in _ERR_PRIVATE):
+        return "Y203"
+    if any(k in text for k in _ERR_NOTFOUND):
+        return "Y202"
+    if any(k in text for k in _ERR_RATE):
+        return "N102"
+    if any(k in text for k in _ERR_SERVER):
+        return "N104"
+    is_net = isinstance(exc, (asyncio.TimeoutError, TimeoutError, ConnectionError, requests.exceptions.ConnectionError,
+                              requests.exceptions.Timeout))
+    if is_net or any(k in text for k in _ERR_NET):
+        return "N103" if where in _ERR_SEND_WHERES else "N101"
+    if any(k in text for k in _ERR_PROC):
+        return "N105"
+    if any(k in text for k in _ERR_LINK):
+        return "Y201"
+    return "Y299"
+
+
+def error_text(code: str) -> str:
+    """پیام قالب‌دار کاربر (به زبان خودش): خطا / سطح / توضیحات."""
+    info = ERROR_CATALOG[code]
+    return T("err.fmt", level=T("err.level." + info["level"]), desc=T("err.desc." + info["desc"]))
+
+
+def _sanitize(text: str, limit: int = 400) -> str:
+    """توکن/کلید/کوکی رو از متن فنی پاک می‌کنه."""
+    text = re.sub(r"\b\d{6,12}:[A-Za-z0-9_-]{30,}\b", "[token]", text)
+    text = re.sub(r"(?i)bearer\s+[A-Za-z0-9._~+/=-]+", "Bearer [hidden]", text)
+    text = re.sub(r"(?i)\b(sessionid|sid|access_token|refresh_token|api[_-]?key|token|secret|key)=([^&\s]+)", r"\1=[hidden]", text)
+    return text.strip()[:limit]
+
+
+def _err_throttle(code: str):
+    """حداکثر ۳ گزارش برای هر کد در هر ۱۰ دقیقه؛ بقیه شمرده می‌شن و توی گزارش بعدی میان."""
+    now = time.time()
+    w = _err_window.get(code)
+    if not w or now - w["start"] > 600:
+        carried = w["skipped"] if w else 0
+        _err_window[code] = {"start": now, "sent": 1, "skipped": 0}
+        return True, carried
+    if w["sent"] < 3:
+        w["sent"] += 1
+        return True, 0
+    w["skipped"] += 1
+    return False, 0
+
+
+async def _report_error_to_admins(bot_, code, exc, where, user_id, url, user_text):
+    try:
+        allowed, carried = _err_throttle(code)
+        if not allowed:
+            return
+        info = ERROR_CATALOG[code]
+        urow = await asyncio.to_thread(get_db().get_user, user_id)
+        who = f"{display_name(urow)} {username_text(urow)}".strip() if urow else "نامشخص"
+        lines = [
+            "🚨 گزارش خطا",
+            f"سطح: {ERR_LEVEL_FA[info['level']]}  |  کد: {code}",
+            f"عنوان: {info['title']}",
+            f"👤 کاربر: {who} (آیدی تلگرام {user_id})",
+            f"📍 مرحله: {ERR_WHERE_FA.get(where, where)}",
+            f"🔗 لینک: {url or '—'}",
+            f"🕒 زمان: {to_local(utcnow()).strftime('%H:%M:%S')}",
+            "",
+            f"❓ مشکل چیه؟\n{info['why']}",
+            "",
+            f"🛠 چطور رفعش کنم؟\n{info['fix']}",
+            "",
+            "📨 پیامی که به کاربر رفت:\n" + user_text.replace("\n", " | "),
+            "",
+            f"🔎 جزئیات فنی ({type(exc).__name__}):\n{_sanitize(str(exc))}",
+        ]
+        if info["level"] == "red":
+            lines.append("\n⚠️ بعد از رفع، /fixed " + code + " رو بزن تا به کاربرهای این خطا «مشکل رفع شد» بره.")
+        if carried:
+            lines.append(f"\n(+{carried} مورد مشابه توی ده دقیقه‌ی قبل گزارش نشد)")
+        if code in ("R301", "R302"):
+            lines.append("\n" + await cookie_report())
+        text = "\n".join(lines)
+        for admin_id in ADMIN_IDS:
+            try:
+                await bot_.send_message(chat_id=admin_id, text=text[:4000])
+            except Exception:
+                pass
+    except Exception:
+        logger.exception("could not report an error to the admins")
+
+
+async def fail_user(bot_, exc, where: str, user_id: int, url: str = None) -> str:
+    """
+    یه خطا رو دسته‌بندی می‌کنه، پیام قالب‌دار کاربر رو برمی‌گردونه (که جای خطای خام نمایش داده می‌شه)،
+    اگه سطحش زرد/قرمزه ثبتش می‌کنه (برای پیام «رفع شد» بعدی) و گزارش کامل رو برای مدیرها می‌فرسته.
+    """
+    code = classify_error(exc, where)
+    info = ERROR_CATALOG[code]
+    text = error_text(code)
+    if info["level"] != "normal":
+        try:
+            await asyncio.to_thread(
+                get_db().add_incident, code, info["level"], user_id, user_id, where, (url or "")[:300],
+                _sanitize(str(exc))[:400],
+            )
+        except Exception:
+            logger.exception("could not store the incident")
+    try:
+        asyncio.create_task(_report_error_to_admins(bot_, code, exc, where, user_id, url, text))
+    except Exception:
+        logger.exception("could not schedule the admin error report")
+    return text
+
+
+async def resolve_and_notify(bot_, codes=None, levels=("yellow", "red")):
+    """به کاربرهایی که خطای باز (زرد/قرمز) دارن «آپدیت شد و مشکل رفع شد» می‌فرسته و خطاها رو می‌بنده."""
+    db_ = get_db()
+    rows = await asyncio.to_thread(db_.unresolved_incidents, codes, levels)
+    users = {}
+    for r in rows:
+        users.setdefault(r["user_id"], r["chat_id"])
+    sent = 0
+    for uid, chat_id in users.items():
+        try:
+            urow = await asyncio.to_thread(db_.get_user, uid)
+            with lang_scope(urow["lang"] if urow else None):
+                msg = T("err.fixed")
+            await bot_.send_message(chat_id=chat_id, text=msg)
+            sent += 1
+        except Exception:
+            pass
+        await asyncio.sleep(0.05)
+    await asyncio.to_thread(db_.resolve_incidents, [r["id"] for r in rows])
+    return sent, len(rows)
+
+
+async def fixed_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    """/fixed [کد | red | yellow | all] (فقط مدیر): پیام «آپدیت شد و مشکل رفع شد» برای کاربرهای دارای خطای باز."""
+    if not is_admin(update.effective_user.id):
+        return
+    arg = (context.args[0] if context.args else "all").strip().lower()
+    codes, levels = None, ("yellow", "red")
+    if arg in ("red", "قرمز"):
+        levels = ("red",)
+    elif arg in ("yellow", "زرد"):
+        levels = ("yellow",)
+    elif arg != "all":
+        code = arg.upper()
+        if code not in ERROR_CATALOG:
+            await update.message.reply_text("❌ کد نامعتبره. نمونه: /fixed R301  یا  /fixed red  یا  /fixed all")
+            return
+        codes = (code,)
+    users, incidents = await resolve_and_notify(context.bot, codes, levels)
+    await update.message.reply_text(f"✅ پیام «آپدیت شد و مشکل رفع شد» برای {users} کاربر فرستاده شد ({incidents} خطای باز بسته شد).")
+
+
+async def errors_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    """/errors (فقط مدیر): خلاصه‌ی خطاهای ۲۴ ساعت اخیر (زرد/قرمز، چون خطای معمولی ذخیره نمی‌شه) و خطاهای بازِ رفع‌نشده."""
+    if not is_admin(update.effective_user.id):
+        return
+    rows = await asyncio.to_thread(get_db().incident_stats, to_iso(utcnow() - timedelta(hours=24)))
+    if not rows:
+        await update.message.reply_text("✅ توی ۲۴ ساعت اخیر خطای زرد یا قرمزی ثبت نشده.")
+        return
+    lines = ["📋 خطاهای زرد/قرمز ۲۴ ساعت اخیر:"]
+    for r in rows:
+        info = ERROR_CATALOG.get(r["code"], {"title": r["code"], "level": r["level"]})
+        lines.append(f"{ERR_LEVEL_FA[r['level']]} {r['code']} — {info['title']}: {r['c']} بار (باز: {r['open']})")
+    lines.append("\nبعد از رفع: /fixed <کد> یا /fixed all")
+    await update.message.reply_text("\n".join(lines))
+
+
+async def global_error_handler(update, context: ContextTypes.DEFAULT_TYPE):
+    """خطاهای پیش‌بینی‌نشده‌ی هندلرها: گزارش به مدیر + پیام قالب‌دار به کاربر (به‌جای سکوت)."""
+    exc = context.error
+    logger.error("unhandled exception", exc_info=exc)
+    low = str(exc).lower()
+    if any(b in low for b in _ERR_BENIGN):
+        return
+    try:
+        from telegram import error as tgerr
+
+        if isinstance(exc, (tgerr.Forbidden, tgerr.ChatMigrated)):
+            return
+        if not isinstance(update, Update) or not update.effective_user or not update.effective_chat:
+            return  # خطاهای شبکه‌ی خودِ polling؛ کاربری درگیرش نیست
+        uid = update.effective_user.id
+        text = await fail_user(context.bot, exc, "handler", uid)
+        await context.bot.send_message(chat_id=update.effective_chat.id, text=text)
+    except Exception:
+        logger.exception("error handler failed")
 
 
 # --------------------------------------------------------------------------------------
@@ -3421,7 +3834,7 @@ async def cookies_document(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await asyncio.to_thread(_write_merged_cookies)
         _IG_WALL["last_alert"] = 0.0
         _YT_PROBLEM["last_alert"] = 0.0
-    tips = []
+    tips, fixed_codes = [], []
     for p in saved:
         if p == "other":
             results.append(f"{COOKIE_LABELS[p]}: ✅ {len(_COOKIE_STORE[p])} کوکی ذخیره شد.")
@@ -3429,6 +3842,8 @@ async def cookies_document(update: Update, context: ContextTypes.DEFAULT_TYPE):
         state, detail = await asyncio.to_thread(instagram_session_check if p == "instagram" else youtube_session_check)
         live = session_check_text(p, state, detail)
         results.append(f"{COOKIE_LABELS[p]}: ✅ ذخیره و فعال شد.\n   {live}")
+        if state == "ok":
+            fixed_codes.append("R301" if p == "instagram" else "R302")
         if state == "invalid":
             results[-1] += "\n   ⚠️ ذخیره شد ولی به نظر کار نمی‌کنه؛ کوکی تازه‌ای بده."
             tips.append(COOKIE_TIP_IG if p == "instagram" else COOKIE_TIP_YT)
@@ -3437,6 +3852,16 @@ async def cookies_document(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await update.message.delete()  # فایل کوکی توی چت نمونه
     except Exception:
         pass
+    for code in fixed_codes:  # کوکی سالم شد → به کاربرهایی که این خطای قرمز رو گرفته بودن «رفع شد» می‌ره
+        try:
+            users, _ = await resolve_and_notify(context.bot, (code,))
+            if users:
+                await context.bot.send_message(
+                    chat_id=update.effective_chat.id,
+                    text=f"📣 پیام «مشکل رفع شد» برای {users} کاربری که خطای {code} گرفته بودن فرستاده شد.",
+                )
+        except Exception:
+            logger.exception("auto-resolve after cookie update failed")
 
 
 # ------------------------------------------------------------------
@@ -3785,7 +4210,7 @@ async def handle_external_download(update: Update, context: ContextTypes.DEFAULT
                 await asyncio.to_thread(gdrive_delete, drive_id)
             except Exception:
                 logger.warning("could not remove a partially shared drive file")
-        await set_status(query, T("ext.failed") + str(e)[:300])
+        await set_status(query, await fail_user(context.bot, e, "external", uid, entry.get("url")))
     finally:
         _ext_active.discard(uid)
         shutil.rmtree(tmp_dir, ignore_errors=True)
@@ -3875,6 +4300,10 @@ async def _gdrive_device_flow(bot_, chat_id: int):
                 with _gd_lock:
                     _gd_token["value"], _gd_token["exp"] = None, 0.0
                 await bot_.send_message(chat_id=chat_id, text="✅ گوگل درایو وصل شد؛ دانلود خارجی الان فعاله.")
+                try:
+                    await resolve_and_notify(bot_, ("R304",))
+                except Exception:
+                    logger.exception("auto-resolve after drive connect failed")
                 return
             err = data.get("error")
             if err == "authorization_pending":
@@ -3996,7 +4425,7 @@ async def deliver_song(query, context, chat_id: int, url: str, title: str, artis
         return sent_any
     except Exception as e:
         logger.exception("deliver_song failed")
-        await set_status(query, T("deliver_song.5") + str(e)[:300])
+        await set_status(query, await fail_user(context.bot, e, "song_deliver", query.from_user.id, url))
         return False
     finally:
         shutil.rmtree(tmp_dir, ignore_errors=True)
@@ -4101,7 +4530,7 @@ async def find_and_deliver_song(query, context, chat_id: int, title: str, artist
         best = await asyncio.to_thread(search_music, search_query)
     except Exception as e:
         logger.exception("search_music failed in find_and_deliver_song")
-        await set_status(query, T("handle_music_query.3") + str(e)[:300])
+        await set_status(query, await fail_user(context.bot, e, "song_search", query.from_user.id))
         return False
 
     if not best:
@@ -4186,7 +4615,7 @@ async def handle_find_song(update: Update, context: ContextTypes.DEFAULT_TYPE):
             result = await recognize_from_audio_file(query, full_audio_path, duration, tmp_dir)
         except Exception as e:
             logger.exception("find_song audio recognition failed")
-            await set_status(query, T("handle_find_song.5") + str(e)[:300])
+            await set_status(query, await fail_user(context.bot, e, "song_identify", query.from_user.id, url))
             return
         finally:
             shutil.rmtree(tmp_dir, ignore_errors=True)
@@ -4326,7 +4755,7 @@ async def handle_upload_extract_audio(update: Update, context: ContextTypes.DEFA
         await cleanup_after_send(context, query)
     except Exception as e:
         logger.exception("upload extract audio failed")
-        await set_status(query, T("handle_upload_extract_audio.4") + str(e)[:300])
+        await set_status(query, await fail_user(context.bot, e, "upload_extract", query.from_user.id))
     finally:
         shutil.rmtree(tmp_dir, ignore_errors=True)
         UPLOADS.pop(key, None)
@@ -4379,7 +4808,7 @@ async def handle_upload_find_song(update: Update, context: ContextTypes.DEFAULT_
             result = await recognize_from_audio_file(query, path, duration, tmp_dir)
         except Exception as e:
             logger.exception("upload find song failed")
-            await set_status(query, T("handle_find_song.5") + str(e)[:300])
+            await set_status(query, await fail_user(context.bot, e, "upload_identify", query.from_user.id))
             return
         finally:
             shutil.rmtree(tmp_dir, ignore_errors=True)
@@ -4532,6 +4961,9 @@ def main():
     app.add_handler(CallbackQueryHandler(handle_quality_choice, pattern=r"^dl\|"))
     app.add_handler(CallbackQueryHandler(handle_external_download, pattern=r"^ext\|"))
     app.add_handler(CommandHandler("gdrive", gdrive_command))
+    app.add_handler(CommandHandler("fixed", fixed_command))
+    app.add_handler(CommandHandler("errors", errors_command))
+    app.add_error_handler(global_error_handler)
     app.add_handler(CommandHandler("cookies", cookies_command))
     app.add_handler(MessageHandler(filters.Document.ALL & filters.ChatType.PRIVATE, cookies_document), group=1)
     app.add_handler(CallbackQueryHandler(admin_callback, pattern=r"^adm\|"))
